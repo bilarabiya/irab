@@ -1,0 +1,19 @@
+CREATE TABLE IF NOT EXISTS answers (
+  who TEXT NOT NULL,
+  word TEXT NOT NULL,
+  rev TEXT NOT NULL,
+  say TEXT NOT NULL CHECK (say IN ('yes', 'no', 'unsure')),
+  parts TEXT NOT NULL DEFAULT '',
+  role TEXT NOT NULL DEFAULT '',
+  why TEXT NOT NULL DEFAULT '',
+  test INTEGER NOT NULL DEFAULT 0,
+  good INTEGER,
+  day TEXT NOT NULL,
+  PRIMARY KEY (who, word, rev)
+) WITHOUT ROWID;
+CREATE INDEX IF NOT EXISTS by_word ON answers (word, rev);
+CREATE TABLE IF NOT EXISTS snapshot (
+  id INTEGER PRIMARY KEY CHECK (id = 1),
+  at INTEGER NOT NULL,
+  body TEXT NOT NULL
+);

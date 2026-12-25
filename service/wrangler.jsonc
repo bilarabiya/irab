@@ -1,0 +1,11 @@
+{
+  "name": "irab",
+  "main": "src/worker.js",
+  "workers_dev": false,
+  "routes": [{ "pattern": "irab.saeed.cool", "custom_domain": true }],
+  "preview_urls": false,
+  "compatibility_date": "2026-12-01",
+  "vars": { "ORIGINS": "https://bilarabiya.github.io" },
+  "d1_databases": [{ "binding": "DB", "database_name": "irab", "database_id": "9ac89305-7128-4194-8a4f-f6107aedfbe3" }],
+  "ratelimits": [{ "name": "LIMIT", "namespace_id": "1201", "simple": { "limit": 60, "period": 60 } }]
+}
