@@ -7,8 +7,10 @@
 
 ### جمل حديثة مُعرَبة، يراجعها الناس كلمة كلمة
 
+<p align="center" dir="rtl">
 <a href="https://github.com/bilarabiya/irab/actions/workflows/test.yml"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bilarabiya/.github/main/badges/irab/tests-dark.svg"><img alt="الاختبارات" src="https://raw.githubusercontent.com/bilarabiya/.github/main/badges/irab/tests-light.svg"></picture></a>
 <a href="https://github.com/bilarabiya/irab/blob/main/LICENSE"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bilarabiya/.github/main/badges/irab/license-dark.svg"><img alt="الرخصة" src="https://raw.githubusercontent.com/bilarabiya/.github/main/badges/irab/license-light.svg"></picture></a>
+</p>
 
 [شارك في الحكم](https://bilarabiya.github.io/irab/)
 
